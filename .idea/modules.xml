@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Activity01_VerificacaoMaioridade/Activity01_VerificacaoMaioridade.iml" filepath="$PROJECT_DIR$/Activity01_VerificacaoMaioridade/Activity01_VerificacaoMaioridade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity02_ClassificacaoNotas/Activity02_ClassificacaoNotas.iml" filepath="$PROJECT_DIR$/Activity02_ClassificacaoNotas/Activity02_ClassificacaoNotas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity03_ParOuImpar/Activity03_ParOuImpar.iml" filepath="$PROJECT_DIR$/Activity03_ParOuImpar/Activity03_ParOuImpar.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity04_VerificacaoLogin/Activity04_VerificacaoLogin.iml" filepath="$PROJECT_DIR$/Activity04_VerificacaoLogin/Activity04_VerificacaoLogin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity05_VerificacaoDiasDaSemana/Activity05_VerificacaoDiasDaSemana.iml" filepath="$PROJECT_DIR$/Activity05_VerificacaoDiasDaSemana/Activity05_VerificacaoDiasDaSemana.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity06_VerificacaoAprovacaoEscolar/Activity06_VerificacaoAprovacaoEscolar.iml" filepath="$PROJECT_DIR$/Activity06_VerificacaoAprovacaoEscolar/Activity06_VerificacaoAprovacaoEscolar.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity07_CalculadoraSimples/Activity07_CalculadoraSimples.iml" filepath="$PROJECT_DIR$/Activity07_CalculadoraSimples/Activity07_CalculadoraSimples.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity08_ClassificacaoTemperatura/Activity08_ClassificacaoTemperatura.iml" filepath="$PROJECT_DIR$/Activity08_ClassificacaoTemperatura/Activity08_ClassificacaoTemperatura.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity09_VerificacaoNumero/Activity09_VerificacaoNumero.iml" filepath="$PROJECT_DIR$/Activity09_VerificacaoNumero/Activity09_VerificacaoNumero.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity10_CalculoDescontoProgressivo/Activity10_CalculoDescontoProgressivo.iml" filepath="$PROJECT_DIR$/Activity10_CalculoDescontoProgressivo/Activity10_CalculoDescontoProgressivo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Activity11_CalculoSalario/Activity11_CalculoSalario.iml" filepath="$PROJECT_DIR$/Activity11_CalculoSalario/Activity11_CalculoSalario.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Atividade02_Condicoes.iml" filepath="$PROJECT_DIR$/.idea/Atividade02_Condicoes.iml" />
+    </modules>
+  </component>
+</project>
